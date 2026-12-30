@@ -1,0 +1,1 @@
+Jane Doe built an internal log parser at Acme Corp between 2022 and 2024. It reduced triage latency by 35% across 12+ services handling 50,000 events per day. In 2026 she added SQLite caching so offline checks finish locally.

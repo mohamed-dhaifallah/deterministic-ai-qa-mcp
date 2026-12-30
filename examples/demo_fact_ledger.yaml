@@ -1,0 +1,15 @@
+# Synthetic demo fact ledger (Jane Doe / Acme Corp — zero personal data)
+verified_years:
+  - "2022"
+  - "2024"
+  - "2026"
+
+verified_metrics:
+  - "35%"
+  - "12+"
+  - "50,000"
+
+forbidden_claims:
+  - "Kubernetes"
+  - "AWS Certified"
+  - "10+ years"

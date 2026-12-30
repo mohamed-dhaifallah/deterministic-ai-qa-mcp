@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "phrases": [
+    "delve",
+    "tapestry",
+    "synergy",
+    "results-driven",
+    "spearheaded",
+    "seamlessly",
+    "leveraging",
+    "fostering",
+    "underscoring",
+    "showcasing",
+    "exact engineering shift"
+  ],
+  "structural_regex_rules": [
+    {
+      "id": "negative_parallelism_beyond",
+      "pattern": "\\bmoving\\s+beyond\\b.{1,70}\\btoward\\b",
+      "reason": "Avoid 'moving beyond X toward Y' contrast framing."
+    },
+    {
+      "id": "negative_parallelism_not_just",
+      "pattern": "\\bnot\\s+(?:just|only|merely)\\b.{1,60}\\bbut(?:\\s+also)?\\b",
+      "reason": "Avoid 'not just X, but Y' framing."
+    },
+    {
+      "id": "hollow_ing_ending",
+      "pattern": ",\\s+(?:ensuring|enabling|driving|fostering|highlighting|underscoring|showcasing)\\b",
+      "reason": "Avoid trailing '-ing' clauses inflating significance."
+    }
+  ],
+  "thresholds": {
+    "max_bold_label_ratio": 0.35,
+    "min_bullets_for_ratio": 4,
+    "max_letter_words": 240,
+    "max_letter_em_dashes": 2,
+    "disallow_letter_bullets": true,
+    "disallow_letter_bold": true
+  }
+}
